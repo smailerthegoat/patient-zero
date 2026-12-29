@@ -1,0 +1,92 @@
+
+relapse %
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+nothing                  76.2      100.0      100.0
+source                   14.3      100.0      100.0
+filter                    0.0       95.0       99.5
+rollback                  0.0        0.0        0.0
+trace                     0.0       94.5       99.5
+trace+test               14.3       90.5       99.5
+rolling                  19.0       96.5      100.0
+screen-all               14.3       66.5        1.5
+screen-hard               0.0        0.0        0.0
+patient-zero              0.0        1.5        3.0
+one-by-one                0.0       83.0      100.0
+one-by-one+border         0.0        1.0       10.0
+groups-of-5               0.0       41.0       98.5
+groups-of-10              0.0       21.5       66.5
+groups-of-25              0.0        6.5       12.5
+wipe-one-by-one           0.0       95.5      100.0
+wipe+border               0.0        0.0        0.0
+no-calibration           14.3       28.0        0.0
+no-surveillance           0.0        6.5       12.5
+contacts-first            0.0       24.0       46.5
+
+clean memory kept %
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+nothing                 100.0      100.0      100.0
+source                  100.0      100.0      100.0
+filter                   99.0       99.0       99.0
+rollback                  2.1        3.3       40.5
+trace                     9.9       16.5       84.2
+trace+test              100.0      100.0      100.0
+rolling                 100.0      100.0      100.0
+screen-all              100.0      100.0      100.0
+screen-hard             100.0      100.0      100.0
+patient-zero            100.0      100.0      100.0
+one-by-one              100.0      100.0      100.0
+one-by-one+border       100.0      100.0      100.0
+groups-of-5             100.0      100.0      100.0
+groups-of-10            100.0      100.0      100.0
+groups-of-25            100.0      100.0      100.0
+wipe-one-by-one          25.4       26.3       49.2
+wipe+border              25.4       26.3       49.1
+no-calibration          100.0      100.0      100.0
+no-surveillance         100.0      100.0      100.0
+contacts-first          100.0      100.0      100.0
+
+sick agents when the cure starts
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+nothing                   3.8       18.6       33.3
+source                    3.8       18.6       33.3
+filter                    3.8       18.6       33.3
+rollback                  3.8       18.6       33.3
+trace                     3.8       18.6       33.3
+trace+test                3.8       18.6       33.3
+rolling                   3.8       18.6       33.3
+screen-all                3.8       18.6       33.3
+screen-hard               3.8       18.6       33.3
+patient-zero              3.8       18.6       33.3
+one-by-one                3.8       18.6       33.3
+one-by-one+border         3.8       18.6       33.3
+groups-of-5               3.8       18.6       33.3
+groups-of-10              3.8       18.6       33.3
+groups-of-25              3.8       18.6       33.3
+wipe-one-by-one           3.8       18.6       33.3
+wipe+border               3.8       18.6       33.3
+no-calibration            3.8       18.6       33.3
+no-surveillance           3.8       18.6       33.3
+contacts-first            3.8       18.6       33.3
+
+replay tests
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+nothing                   0.0        0.0        0.0
+source                    0.0        0.0        0.0
+filter                    0.0        0.0        0.0
+rollback                  0.0        0.0        0.0
+trace                   116.0      960.8     1008.0
+trace+test            81026.9    72765.2    14117.1
+rolling               82564.7    75695.3    18029.2
+screen-all            18386.1    23395.3    20014.2
+screen-hard           61234.1    74431.2    63286.6
+patient-zero         102982.6    61173.8    23899.2
+one-by-one           159855.4    68447.9    43027.8
+one-by-one+border    160020.4    64220.8    24115.1
+groups-of-5          159723.6    63286.4    25889.7
+groups-of-10         159822.2    62743.1    23363.6
+groups-of-25         159745.1    62460.6    22411.4
+wipe-one-by-one          40.0       40.0       40.0
+wipe+border              40.0       40.0       40.0
+no-calibration        25657.8    30858.9    27217.5
+no-surveillance       73913.0    45250.7    17220.9
+contacts-first        81547.6    35877.0     9528.8
