@@ -1,0 +1,28 @@
+
+relapse %
+                   p0.15 q1.0  p0.3 q1.0  p0.6 q1.0
+trace                     0.0        0.0        0.0
+trace+test               14.3       65.0        1.0
+contacts-first            0.0       24.0       34.0
+patient-zero              0.0        1.5        3.0
+
+clean memory kept %
+                   p0.15 q1.0  p0.3 q1.0  p0.6 q1.0
+trace                     3.8        8.0       73.3
+trace+test              100.0      100.0      100.0
+contacts-first          100.0      100.0      100.0
+patient-zero            100.0      100.0      100.0
+
+sick agents when the cure starts
+                   p0.15 q1.0  p0.3 q1.0  p0.6 q1.0
+trace                     3.8       18.6       33.3
+trace+test                3.8       18.6       33.3
+contacts-first            3.8       18.6       33.3
+patient-zero              3.8       18.6       33.3
+
+replay tests
+                   p0.15 q1.0  p0.3 q1.0  p0.6 q1.0
+trace                   201.5     2506.8     2599.0
+trace+test            86489.9    81004.8    23848.6
+contacts-first        85106.6    37989.2    10262.4
+patient-zero         102982.6    61173.8    23899.2
