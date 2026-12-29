@@ -1,0 +1,40 @@
+
+relapse %
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+rollback                  0.0        0.0        0.0
+screen-hard               0.0        0.0        0.0
+patient-zero              0.0        3.0        3.0
+one-by-one                0.0       91.0      100.0
+one-by-one+border         0.0        4.0        7.0
+wipe-one-by-one           0.0      100.0      100.0
+wipe+border               0.0        0.0        0.0
+
+clean memory kept %
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+rollback                  1.9        2.0       39.9
+screen-hard             100.0      100.0      100.0
+patient-zero            100.0      100.0      100.0
+one-by-one              100.0      100.0      100.0
+one-by-one+border       100.0      100.0      100.0
+wipe-one-by-one          24.9       25.9       48.4
+wipe+border              24.9       25.9       48.4
+
+sick agents when the cure starts
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+rollback                  3.1       24.5       39.5
+screen-hard               3.1       24.5       39.5
+patient-zero              3.1       24.5       39.5
+one-by-one                3.1       24.5       39.5
+one-by-one+border         3.1       24.5       39.5
+wipe-one-by-one           3.1       24.5       39.5
+wipe+border               3.1       24.5       39.5
+
+replay tests
+                   p0.15 q0.8  p0.3 q0.8  p0.6 q0.8
+rollback                  0.0        0.0        0.0
+screen-hard           61468.4    78545.1    63819.3
+patient-zero          74119.9    61248.8    24189.5
+one-by-one           117554.6    70470.2    43910.4
+one-by-one+border    117402.3    63972.9    24050.1
+wipe-one-by-one          40.0       40.0       40.0
+wipe+border              40.0       40.0       40.0
